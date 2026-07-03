@@ -1,0 +1,46 @@
+========================================================
+FILE 01: LỊCH SỬ PROMPT - BÀI TẬP 02 (SRS eKYC)
+Session 12 - Nguyễn Thế Kiên - PTIT232
+========================================================
+
+--------------------------------------------------------
+PROMPT 1: Sinh khung tài liệu SRS chuẩn IEEE
+--------------------------------------------------------
+
+Hãy đóng vai một Technical Writer chuyên viết tài liệu SRS (Software
+Requirements Specification) theo chuẩn IEEE 830 cho các dự án ngân hàng số.
+
+Dựa trên kết quả phân tích nghiệp vụ eKYC của ABC Bank (đã cung cấp ở
+file phân tích Bài 01), hãy viết tài liệu SRS chính thức để bàn giao cho
+đội Development và QA.
+
+Cấu trúc bắt buộc gồm 5 phần:
+1. Introduction: Purpose, Scope, Definitions & Acronyms
+2. Overall Description: Product Perspective, User Classes, Constraints
+3. Specific Functional Requirements: các module Đăng ký tài khoản,
+   Upload & OCR CCCD, Xác thực khuôn mặt, Kích hoạt tài khoản
+4. Non-Functional Requirements: Security, Performance, Availability
+5. Visual Diagram: mã Mermaid vẽ Use Case Diagram
+
+Trình bày dạng Markdown, viết bằng tiếng Việt (giữ thuật ngữ kỹ thuật
+tiếng Anh khi cần).
+
+[Đính kèm nội dung phân tích nghiệp vụ từ Bài 01]
+
+--------------------------------------------------------
+PROMPT 2: Chi tiết hóa Functional Requirements theo module
+--------------------------------------------------------
+
+Với phần 3 (Functional Requirements), hãy chi tiết hóa từng module thành
+các yêu cầu cụ thể có mã FR, mô tả, input, output, và điều kiện xử lý lỗi.
+Đảm bảo bao phủ 4 module: Đăng ký tài khoản, Upload & OCR CCCD,
+Xác thực khuôn mặt (Liveness), Kích hoạt tài khoản.
+
+--------------------------------------------------------
+PROMPT 3: Sinh Use Case Diagram bằng Mermaid
+--------------------------------------------------------
+
+Hãy sinh mã Mermaid để vẽ Use Case Diagram cho hệ thống eKYC, mô tả
+luồng thao tác giữa Actor (Khách hàng, Hệ thống eKYC, Core Banking,
+Giao dịch viên) và các Use Case. Sử dụng cú pháp Mermaid hợp lệ để
+render được thành ảnh.
